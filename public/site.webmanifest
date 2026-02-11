@@ -1,0 +1,21 @@
+{
+  "name": "Law Bridge Advisory Limited",
+  "short_name": "Law Bridge",
+  "description": "Professional legal services based in Surrey, United Kingdom.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1B2A4A",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
